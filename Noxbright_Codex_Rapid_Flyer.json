@@ -1,0 +1,2822 @@
+{
+	"siteVersion": "2.26.1",
+	"_meta": {
+		"sources": [
+			{
+				"json": "NoxbrightBestiary",
+				"abbreviation": "NXB",
+				"full": "Noxbright Codex",
+				"version": "0",
+				"authors": [
+					"Nox"
+				],
+				"color": "00a49b",
+				"edition": "classic"
+			}
+		],
+		"dateAdded": 1775767791,
+		"dateLastModified": 1775767791,
+		"edition": "classic"
+	},
+	"spell": [
+		{
+			"name": "Bloodrend",
+			"source": "NoxbrightBestiary",
+			"level": 2,
+			"school": "N",
+			"time": [
+				{
+					"number": 1,
+					"unit": "bonus"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "feet",
+					"amount": 30
+				}
+			},
+			"components": {
+				"s": true,
+				"m": "an object sharp enough to draw blood"
+			},
+			"duration": [
+				{
+					"type": "instant"
+				}
+			],
+			"meta": {
+				"ritual": true
+			},
+			"entries": [
+				"You take {@damage 3d4+3} piercing damage, which cannot be prevented or reduced, and your maximum hit points are reduced by half this amount (rounded up) until you finish a short or long rest. If this damage reduces you to 0 hit points, you die. Choose a non-Construct creature, if it is in range and is not warded by a {@spell protection from evil and good}, {@spell magic circle}, or similar spell, then it loses the same amount of hit points as the damage you took."
+			],
+			"entriesHigherLevel": [
+				{
+					"type": "entries",
+					"name": "At Higher Levels",
+					"entries": [
+						"When cast with a spell slot 3rd or higher, you may choose an additional creature within range for each spell level higher than 2nd."
+					]
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Wizard",
+						"source": "PHB"
+					},
+					{
+						"name": "Warlock",
+						"source": "PHB"
+					},
+					{
+						"name": "Cleric",
+						"source": "PHB"
+					},
+					{
+						"name": "Paladin",
+						"source": "PHB"
+					},
+					{
+						"name": "Ranger",
+						"source": "PHB"
+					},
+					{
+						"name": "Sorcerer",
+						"source": "PHB"
+					}
+				]
+			}
+		},
+		{
+			"name": "Coiling Connection",
+			"source": "NoxbrightBestiary",
+			"level": 2,
+			"school": "V",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "feet",
+					"amount": 30
+				}
+			},
+			"components": {
+				"s": true,
+				"m": "a magnet"
+			},
+			"duration": [
+				{
+					"type": "instant"
+				}
+			],
+			"entries": [
+				"Tendrils of shimmering energy connect two creatures you can see within range and are no more than 30 feet apart with a clear path between them. Each of these creatures makes a Strength saving throw. Each creature that fails its saving throw is moved in a straight line up to 30 feet directly towards or up to 30 feet directly away from the other creature (choose for each creature). If they move at least 15 feet and collide with another creature or object, they stop and take {@damage 2d6} bludgeoning damage, as does the creature or object they strike."
+			],
+			"entriesHigherLevel": [
+				{
+					"type": "entries",
+					"name": "At Higher Levels",
+					"entries": [
+						"If cast at 3rd level or higher, the range, distance between the creatures, and the maximum distance a creature can be moved increases by 10 feet and the damage dealt by {@damage 1d6} for each level beyond 2nd."
+					]
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Wizard",
+						"source": "PHB"
+					},
+					{
+						"name": "Sorcerer",
+						"source": "PHB"
+					},
+					{
+						"name": "Bard",
+						"source": "PHB"
+					},
+					{
+						"name": "Warlock",
+						"source": "PHB"
+					}
+				]
+			}
+		},
+		{
+			"name": "Death's Embrace",
+			"source": "NoxbrightBestiary",
+			"level": 1,
+			"school": "N",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "feet",
+					"amount": 60
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "minute",
+						"amount": 1
+					}
+				}
+			],
+			"entries": [
+				"You animate a corpse with just enough energy to lunge for someone. Choose a corpse within range, it immediately animates, is moved up to 20 feet, and attempts to grapple a creature of your choice. The animated corpse has the statistics of a zombie, but can't otherwise move or take actions or reactions, and has a Strength modifier equal to your spellcasting ability modifier. While {@condition grappled} the creature is also {@condition restrained}. When the spell ends, the zombie reverts back into a lifeless corpse. The spell ends early if the zombie is destroyed or the creature is no longer {@condition grappled}.",
+				"You may alternatively target a zombie currently under your control instead of animating a new corpse, which returns to being a normal zombie when the spell is over."
+			],
+			"entriesHigherLevel": [
+				{
+					"type": "entries",
+					"name": "At Higher Levels",
+					"entries": [
+						"When cast using a spell slot of 2nd level or higher, you can target an additional corpse or zombie for each spell slot above 1st, which may attempt to grapple the same or different creature."
+					]
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Wizard",
+						"source": "PHB"
+					},
+					{
+						"name": "Warlock",
+						"source": "PHB"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Death",
+							"shortName": "Death",
+							"source": "DMG"
+						}
+					}
+				]
+			},
+			"conditionInflict": [
+				"grappled",
+				"restrained"
+			]
+		},
+		{
+			"name": "Detect Scrying",
+			"source": "NoxbrightBestiary",
+			"otherSources": [
+				{
+					"source": "RMR"
+				}
+			],
+			"level": 1,
+			"school": "D",
+			"time": [
+				{
+					"number": 1,
+					"unit": "minute"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "self"
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true,
+				"m": "a magnifying glass"
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "hour",
+						"amount": 12
+					}
+				}
+			],
+			"meta": {
+				"ritual": true
+			},
+			"entries": [
+				"For the duration, you become aware if divination magic or telepathic communication is being used within 30 ft of you. You do not learn the location or source, only that it is present and whether it is divination magic and/or a type of telepathy."
+			],
+			"entriesHigherLevel": [
+				{
+					"type": "entries",
+					"name": "At Higher Levels",
+					"entries": [
+						"If cast at 3rd level or above, the duration is 24 hours and when you detect divination or telepathy, you can may perform an intelligence check against its originator. You have advantage on this check if you have prior knowledge or experience with its source. On a win, you learn the nature and/or location any sources, sensors, senders, or recipients within the 30 ft radius. If cast at 5th level or above, wining the contest also lets you know this information about the corresponding sources, senders, or receivers outside of the radius, and if they include communication, the contents of those communications."
+					]
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Bard",
+						"source": "PHB"
+					},
+					{
+						"name": "Cleric",
+						"source": "PHB"
+					},
+					{
+						"name": "Druid",
+						"source": "PHB"
+					},
+					{
+						"name": "Paladin",
+						"source": "PHB"
+					},
+					{
+						"name": "Ranger",
+						"source": "PHB"
+					},
+					{
+						"name": "Sorcerer",
+						"source": "PHB"
+					},
+					{
+						"name": "Wizard",
+						"source": "PHB"
+					},
+					{
+						"name": "Artificer",
+						"source": "TCE"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Bard",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "College of Lore",
+							"shortName": "Lore",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Arcana Domain",
+							"shortName": "Arcana",
+							"source": "SCAG"
+						}
+					},
+					{
+						"class": {
+							"name": "Fighter",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Eldritch Knight",
+							"shortName": "Eldritch Knight",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Paladin",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Oath of the Watchers",
+							"shortName": "Watchers",
+							"source": "TCE"
+						}
+					},
+					{
+						"class": {
+							"name": "Rogue",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Arcane Trickster",
+							"shortName": "Arcane Trickster",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Sorcerer",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Divine Soul",
+							"shortName": "Divine Soul",
+							"source": "XGE"
+						}
+					},
+					{
+						"class": {
+							"name": "Wizard",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Diviner",
+							"shortName": "Diviner",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Arcana Domain",
+							"shortName": "Arcana",
+							"source": "SCAG"
+						}
+					},
+					{
+						"class": {
+							"name": "Fighter",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Eldritch Knight",
+							"shortName": "Eldritch Knight",
+							"source": "PHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Paladin",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Oath of the Watchers",
+							"shortName": "Watchers",
+							"source": "TCE"
+						}
+					},
+					{
+						"class": {
+							"name": "Rogue",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Arcane Trickster",
+							"shortName": "Arcane Trickster",
+							"source": "PHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Sorcerer",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Divine Soul",
+							"shortName": "Divine Soul",
+							"source": "XGE"
+						}
+					}
+				]
+			},
+			"races": [
+				{
+					"name": "Firbolg",
+					"source": "MPMM"
+				},
+				{
+					"name": "Firbolg",
+					"source": "VGM"
+				},
+				{
+					"name": "Half-Elf (Variant; Mark of Detection)",
+					"source": "ERLW",
+					"baseName": "Half-Elf",
+					"baseSource": "PHB"
+				}
+			],
+			"optionalfeatures": [
+				{
+					"name": "Book of Ancient Secrets",
+					"source": "PHB",
+					"featureType": [
+						"EI"
+					]
+				},
+				{
+					"name": "Eldritch Sight",
+					"source": "PHB",
+					"featureType": [
+						"EI"
+					]
+				},
+				{
+					"name": "Pact of the Tome",
+					"source": "XPHB",
+					"featureType": [
+						"EI"
+					]
+				}
+			],
+			"feats": [
+				{
+					"name": "Aberrant Dragonmark",
+					"source": "ERLW"
+				},
+				{
+					"name": "Artificer Initiate",
+					"source": "TCE"
+				},
+				{
+					"name": "Fey Touched",
+					"source": "TCE"
+				},
+				{
+					"name": "Divinely Favored",
+					"source": "DSotDQ"
+				},
+				{
+					"name": "Drow High Magic",
+					"source": "XGE"
+				},
+				{
+					"name": "Fey-Touched",
+					"source": "XPHB"
+				},
+				{
+					"name": "Magic Initiate",
+					"source": "XPHB"
+				},
+				{
+					"name": "Ritual Caster",
+					"source": "XPHB"
+				},
+				{
+					"name": "Magic Initiate",
+					"source": "PHB"
+				},
+				{
+					"name": "Ritual Caster",
+					"source": "PHB"
+				},
+				{
+					"name": "Quicksmithing",
+					"source": "PSK"
+				},
+				{
+					"name": "Strixhaven Initiate",
+					"source": "SCC"
+				}
+			],
+			"rewards": [
+				{
+					"name": "Kruphix's Devotee",
+					"source": "MOT"
+				}
+			]
+		},
+		{
+			"name": "Earth Tremor (mod)",
+			"source": "NoxbrightBestiary",
+			"otherSources": [
+				{
+					"source": "EEPC",
+					"page": 17
+				}
+			],
+			"level": 1,
+			"school": "V",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "feet",
+					"amount": 10
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true
+			},
+			"duration": [
+				{
+					"type": "instant"
+				}
+			],
+			"entries": [
+				"You cause a tremor in the ground within range. Each creature other than you in that area and in contact with the ground must make a Dexterity saving throw. On a failed save, a creature takes {@damage 1d6} bludgeoning damage and is knocked {@condition prone}. If the ground in that area is loose earth or stone, it becomes {@quickref difficult terrain||3} until cleared, with each 5-foot-diameter portion requiring at least 1 minute to clear by hand."
+			],
+			"entriesHigherLevel": [
+				{
+					"type": "entries",
+					"name": "At Higher Levels",
+					"entries": [
+						"When you cast this spell using a spell slot of 2nd level or higher, the range increases by 5 feet for each slot level above 1st. [At levels 5 or higher, you may choose to have a line 5 foot wide remain unaffected by the tremors]"
+					]
+				}
+			],
+			"classes": {
+				"fromClassListVariant": [
+					{
+						"name": "Bard",
+						"source": "PHB",
+						"definedInSource": "XGE"
+					},
+					{
+						"name": "Druid",
+						"source": "PHB",
+						"definedInSource": "XGE"
+					},
+					{
+						"name": "Sorcerer",
+						"source": "PHB",
+						"definedInSource": "XGE"
+					},
+					{
+						"name": "Wizard",
+						"source": "PHB",
+						"definedInSource": "XGE"
+					},
+					{
+						"name": "Bard",
+						"source": "XPHB",
+						"definedInSource": "XGE"
+					},
+					{
+						"name": "Druid",
+						"source": "XPHB",
+						"definedInSource": "XGE"
+					},
+					{
+						"name": "Sorcerer",
+						"source": "XPHB",
+						"definedInSource": "XGE"
+					},
+					{
+						"name": "Wizard",
+						"source": "XPHB",
+						"definedInSource": "XGE"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Bard",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "College of Lore",
+							"shortName": "Lore",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Fighter",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Eldritch Knight",
+							"shortName": "Eldritch Knight",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Rogue",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Arcane Trickster",
+							"shortName": "Arcane Trickster",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Wizard",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Evoker",
+							"shortName": "Evoker",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Fighter",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Eldritch Knight",
+							"shortName": "Eldritch Knight",
+							"source": "PHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Rogue",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Arcane Trickster",
+							"shortName": "Arcane Trickster",
+							"source": "PHB"
+						}
+					}
+				]
+			},
+			"feats": [
+				{
+					"name": "Aberrant Dragonmark",
+					"source": "ERLW"
+				},
+				{
+					"name": "Divinely Favored",
+					"source": "DSotDQ"
+				},
+				{
+					"name": "Magic Initiate",
+					"source": "PHB"
+				},
+				{
+					"name": "Magic Initiate",
+					"source": "XPHB"
+				},
+				{
+					"name": "Strixhaven Initiate",
+					"source": "SCC"
+				}
+			],
+			"damageInflict": [
+				"bludgeoning"
+			],
+			"conditionInflict": [
+				"prone"
+			],
+			"savingThrow": [
+				"dexterity"
+			],
+			"miscTags": [
+				"DFT"
+			],
+			"areaTags": [
+				"R"
+			]
+		},
+		{
+			"name": "Encore",
+			"source": "NoxbrightBestiary",
+			"level": 1,
+			"school": "T",
+			"time": [
+				{
+					"number": 1,
+					"unit": "reaction",
+					"condition": "when a creature within range makes a melee attack"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "feet",
+					"amount": 60
+				}
+			},
+			"components": {
+				"v": true
+			},
+			"duration": [
+				{
+					"type": "instant"
+				}
+			],
+			"entries": [
+				"You compound an instant of time for a creature within range you see make a melee attack, but before you know whether it hits or not. It immediately repeats its attack against the same target or another target of your choice within its attack range, using the same attack roll as the initial attack. Damage is rolled, either once for all attacks or simultaneously for each attack (including the initial attack). If the initial attack was a critical hit, the new attack receives no critical hit bonus."
+			],
+			"entriesHigherLevel": [
+				{
+					"type": "entries",
+					"name": "At Higher Levels",
+					"entries": [
+						"When cast with a spell slot 3rd or higher, you may make the target repeat the attack an additional number of times for each two levels of spell slots above 1st.",
+						"3rd = 2x",
+						"5th = 3x",
+						"7th = 4x",
+						"9th = 5x"
+					]
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Wizard",
+						"source": "PHB"
+					},
+					{
+						"name": "Bard",
+						"source": "PHB"
+					},
+					{
+						"name": "Sorcerer",
+						"source": "PHB"
+					}
+				]
+			}
+		},
+		{
+			"name": "Hoverlite",
+			"source": "NoxbrightBestiary",
+			"referenceSources": [
+				"AitFR-DN",
+				"CM",
+				"CoS",
+				"DitLCoT",
+				"DSotDQ",
+				"IDRotF",
+				"OotA",
+				"QftIS",
+				"RoT",
+				"SKT",
+				"TftYP-ToH",
+				"TftYP-WPM",
+				"VEoR",
+				"WDH",
+				"WDMM"
+			],
+			"level": 1,
+			"school": "T",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "self"
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "minute",
+						"amount": 10
+					}
+				}
+			],
+			"entries": [
+				"For the duration you can't be knocked {@condition prone} or take fall damage, and may choose to hover up to 3 feet above surfaces, objects, or liquids that could support your weight. While hovering this way your movement speed is 10 feet and you ignore difficult terrain due to conditions of the ground, such as unevenness or slipperiness, you have disadvantage on saves and contests to prevent yourself from being moved against your will, and you don't reduce the speed of a creature grappling you.",
+				"As an action or bonus action you may choose to land and walk normally, or return to hovering."
+			],
+			"entriesHigherLevel": [
+				{
+					"type": "entries",
+					"name": "At Higher Levels",
+					"entries": [
+						"When you cast this spell using a spell slot of 2nd level or higher, the duration doubles (up to 24 hrs) and the speed which you can hover increases by 5 for each spell slot above 1st.",
+						"2nd: 20 min / 15 ft",
+						"3rd: 40 min / 20 ft",
+						"4th: 80 min / 25 ft",
+						"5th 160 min / 30 ft",
+						"6th 5.3 hrs / 35 ft",
+						"7th 10.6 hrs / 40 ft",
+						"8th 21.3 hrs / 45 ft",
+						"9th 24 hrs / 50 ft"
+					]
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Sorcerer",
+						"source": "PHB"
+					},
+					{
+						"name": "Wizard",
+						"source": "PHB"
+					},
+					{
+						"name": "Artificer",
+						"source": "TCE"
+					},
+					{
+						"name": "Warlock",
+						"source": "PHB"
+					},
+					{
+						"name": "Cleric",
+						"source": "PHB"
+					},
+					{
+						"name": "Bard",
+						"source": "PHB"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Bard",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "College of Lore",
+							"shortName": "Lore",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Fighter",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Eldritch Knight",
+							"shortName": "Eldritch Knight",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Rogue",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Arcane Trickster",
+							"shortName": "Arcane Trickster",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Fighter",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Eldritch Knight",
+							"shortName": "Eldritch Knight",
+							"source": "PHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Rogue",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Arcane Trickster",
+							"shortName": "Arcane Trickster",
+							"source": "PHB"
+						}
+					}
+				]
+			},
+			"races": [
+				{
+					"name": "Genasi (Air)",
+					"source": "EEPC",
+					"baseName": "Genasi",
+					"baseSource": "EEPC"
+				},
+				{
+					"name": "Genasi (Air)",
+					"source": "MPMM",
+					"baseName": "Genasi",
+					"baseSource": "MPMM"
+				},
+				{
+					"name": "Half-Elf (Variant; Mark of Storm)",
+					"source": "ERLW",
+					"baseName": "Half-Elf",
+					"baseSource": "PHB"
+				}
+			],
+			"conditionInflict": [
+				"prone"
+			],
+			"savingThrow": [
+				"constitution"
+			],
+			"miscTags": [
+				"OBJ",
+				"SGT"
+			],
+			"areaTags": [
+				"ST"
+			]
+		},
+		{
+			"name": "Petrichor's False Life",
+			"source": "NoxbrightBestiary",
+			"level": 1,
+			"school": "N",
+			"time": [
+				{
+					"number": 1,
+					"unit": "bonus"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "touch"
+				}
+			},
+			"components": {
+				"s": true,
+				"m": "a drop of alcohol"
+			},
+			"duration": [
+				{
+					"type": "instant"
+				}
+			],
+			"entries": [
+				"A creature you touch gains {@dice 2d4 + 4} {@variantrule Temporary Hit Points|XPHB}."
+			],
+			"entriesHigherLevel": [
+				{
+					"type": "entries",
+					"name": "At Higher Levels",
+					"entries": [
+						"The creature gains {@dice 1d4 + 1} additional {@variantrule Temporary Hit Points|XPHB} for each spell slot level above 1."
+					]
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Sorcerer",
+						"source": "XPHB"
+					},
+					{
+						"name": "Wizard",
+						"source": "XPHB"
+					},
+					{
+						"name": "Artificer",
+						"source": "EFA"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Bard",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "College of Lore",
+							"shortName": "Lore",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Death Domain",
+							"shortName": "Death",
+							"source": "DMG"
+						}
+					},
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Grave Domain",
+							"shortName": "Grave",
+							"source": "XGE"
+						}
+					},
+					{
+						"class": {
+							"name": "Fighter",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Eldritch Knight",
+							"shortName": "Eldritch Knight",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Rogue",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Arcane Trickster",
+							"shortName": "Arcane Trickster",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Warlock",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "The Undying",
+							"shortName": "Undying",
+							"source": "SCAG"
+						}
+					},
+					{
+						"class": {
+							"name": "Warlock",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "The Undead",
+							"shortName": "Undead",
+							"source": "VRGR"
+						}
+					},
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Death Domain",
+							"shortName": "Death",
+							"source": "DMG"
+						}
+					},
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Grave Domain",
+							"shortName": "Grave",
+							"source": "XGE"
+						}
+					},
+					{
+						"class": {
+							"name": "Fighter",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Eldritch Knight",
+							"shortName": "Eldritch Knight",
+							"source": "PHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Rogue",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Arcane Trickster",
+							"shortName": "Arcane Trickster",
+							"source": "PHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Warlock",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "The Undying",
+							"shortName": "Undying",
+							"source": "SCAG"
+						}
+					},
+					{
+						"class": {
+							"name": "Warlock",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "The Undead",
+							"shortName": "Undead",
+							"source": "VRGR"
+						}
+					}
+				]
+			},
+			"optionalfeatures": [
+				{
+					"name": "Fiendish Vigor",
+					"source": "PHB",
+					"featureType": [
+						"EI"
+					]
+				},
+				{
+					"name": "Fiendish Vigor",
+					"source": "XPHB",
+					"featureType": [
+						"EI"
+					]
+				}
+			],
+			"feats": [
+				{
+					"name": "Aberrant Dragonmark",
+					"source": "EFA"
+				},
+				{
+					"name": "Boon of Siberys",
+					"source": "EFA"
+				},
+				{
+					"name": "Mark of Healing",
+					"source": "EFA"
+				},
+				{
+					"name": "Aberrant Dragonmark",
+					"source": "ERLW"
+				},
+				{
+					"name": "Artificer Initiate",
+					"source": "TCE"
+				},
+				{
+					"name": "Shadow Touched",
+					"source": "TCE"
+				},
+				{
+					"name": "Initiate of High Sorcery",
+					"source": "DSotDQ"
+				},
+				{
+					"name": "Magic Initiate",
+					"source": "PHB"
+				},
+				{
+					"name": "Magic Initiate",
+					"source": "XPHB"
+				},
+				{
+					"name": "Shadow-Touched",
+					"source": "XPHB"
+				},
+				{
+					"name": "Strixhaven Initiate",
+					"source": "SCC"
+				}
+			],
+			"miscTags": [
+				"THP"
+			],
+			"rewards": [
+				{
+					"name": "Athreos's Disciple",
+					"source": "MOT"
+				},
+				{
+					"name": "Golgari Charm",
+					"source": "GGR"
+				}
+			]
+		},
+		{
+			"name": "Power Word Grill (Immolation mod)",
+			"source": "NoxbrightBestiary",
+			"referenceSources": [
+				"PotA"
+			],
+			"level": 5,
+			"school": "V",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "feet",
+					"amount": 90
+				}
+			},
+			"components": {
+				"v": true
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "minute",
+						"amount": 1
+					},
+					"concentration": true
+				}
+			],
+			"entries": [
+				"Choose four targets you can see within range to catch fire and sizzle with heat, you may choose the same target more than once. Each target must make a Dexterity saving throw. Each target takes {@damage 2d6} fire damage on a failed save, or half as much damage on a successful one, for each time it was targeted. On a failed save, the target also burns for the spell's duration. At the end of each of its turns, the target repeats the saving throw. It takes {@damage 1d6} fire damage on a failed save for each time it was targeted, and the spell ends on a successful one.",
+				"If damage from this spell kills a target, the target is turned to crispy lump of char."
+			],
+			"classes": {
+				"fromClassListVariant": [
+					{
+						"name": "Sorcerer",
+						"source": "PHB",
+						"definedInSource": "XGE"
+					},
+					{
+						"name": "Wizard",
+						"source": "PHB",
+						"definedInSource": "XGE"
+					},
+					{
+						"name": "Sorcerer",
+						"source": "XPHB",
+						"definedInSource": "XGE"
+					},
+					{
+						"name": "Wizard",
+						"source": "XPHB",
+						"definedInSource": "XGE"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Wizard",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Evoker",
+							"shortName": "Evoker",
+							"source": "XPHB"
+						}
+					}
+				]
+			},
+			"damageInflict": [
+				"fire"
+			],
+			"savingThrow": [
+				"dexterity"
+			],
+			"miscTags": [
+				"SGT"
+			],
+			"areaTags": [
+				"MT",
+				"ST"
+			]
+		},
+		{
+			"name": "Project Image (mod)",
+			"source": "NoxbrightBestiary",
+			"page": 270,
+			"level": 7,
+			"school": "I",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "miles",
+					"amount": 500
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true,
+				"m": {
+					"text": "a small replica of the copied creature made from materials worth at least 5 gp",
+					"cost": 500
+				}
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "day",
+						"amount": 1
+					},
+					"concentration": true
+				}
+			],
+			"entries": [
+				"You create an illusory copy of yourself or another creature you are familiar with that lasts for the duration. The copy can appear at any location within range that you have seen before, regardless of intervening obstacles. The illusion looks and sounds like the original but is intangible. If the illusion takes any damage, it disappears, you take {@damage 2d4} psychic damage multiplied by the number of times the illusion has been created, and you must wait 1 minute before recreating the illusion.",
+				"You can use your bonus action to move the illusion anywhere you have seen within range, and make it gesture, speak, and behave in whatever way you choose. It mimics the original's mannerisms perfectly.",
+				"You can see through its eyes and hear through its ears as if you were in its space. You may cast cantrips through the illusion as if you were in its space.",
+				"Physical interaction with the image reveals it to be an illusion, because things can pass through it. A creature that uses its action to examine the image can determine that it is an illusion with a successful Intelligence ({@skill Investigation}) check against your spell save DC. If a creature discerns the illusion for what it is, the creature can see through the image, and any noise it makes sounds hollow to the creature."
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Bard",
+						"source": "PHB"
+					},
+					{
+						"name": "Wizard",
+						"source": "PHB"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Arcana Domain",
+							"shortName": "Arcana",
+							"source": "SCAG"
+						}
+					},
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Arcana Domain",
+							"shortName": "Arcana",
+							"source": "SCAG"
+						}
+					},
+					{
+						"class": {
+							"name": "Wizard",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Illusionist",
+							"shortName": "Illusionist",
+							"source": "XPHB"
+						}
+					}
+				]
+			},
+			"abilityCheck": [
+				"intelligence"
+			],
+			"miscTags": [
+				"SGT",
+				"UBA"
+			]
+		},
+		{
+			"name": "Reprecussion",
+			"source": "NoxbrightBestiary",
+			"level": 3,
+			"school": "A",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "touch"
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true,
+				"m": "a piece of burnt bread"
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "hour",
+						"amount": 1
+					}
+				}
+			],
+			"entries": [
+				"You touch a willing creature, enchanting it for the duration with a visible marker or aura. If that creature is reduced to 0 hit points while enchanted, the spell ends and each other creature within a 15 foot radius must make a Wisdom saving throw. If a creature fails this saving throw it takes Thunder damage equal to half the maximum HP of the enchanted creature (rounded up) and is {@condition stunned} until the end of its next turn. On a success the creature takes {@damage 2d6} Thunder damage and is not {@condition stunned}."
+			],
+			"entriesHigherLevel": [
+				{
+					"type": "entries",
+					"name": "At Higher Levels",
+					"entries": [
+						"When cast with a spell slot of 4th level or higher, the radius affected increases by 5 and the damage dealt by {@dice 1d6}, for each level above 3rd."
+					]
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Wizard",
+						"source": "PHB"
+					}
+				]
+			},
+			"conditionInflict": [
+				"stunned"
+			]
+		},
+		{
+			"name": "Reset",
+			"source": "NoxbrightBestiary",
+			"level": 2,
+			"school": "C",
+			"time": [
+				{
+					"number": 1,
+					"unit": "reaction",
+					"condition": "you take when a creature moves or teleports within range"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "feet",
+					"amount": 60
+				}
+			},
+			"components": {
+				"v": true
+			},
+			"duration": [
+				{
+					"type": "instant"
+				}
+			],
+			"entries": [
+				"When a creature finishes a move in, teleports into, or passes through a space within range, you may force it to make a Wisdom saving throw. If it fails the save, you rewind time for it, instantly returning it back to the position it was in at the beginning of the turn. It does not regain any previously spent movement. If it had entered range via teleportation from outside of range it is instead moved to the to the farthest unoccupied position within range in the direction it had originated."
+			],
+			"entriesHigherLevel": [
+				{
+					"type": "entries",
+					"name": "At Higher Levels",
+					"entries": [
+						"If cast at 4th level or higher, the creature is {@condition paralyzed} for 1 round after it is returned to its original location."
+					]
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Wizard",
+						"source": "PHB"
+					}
+				]
+			},
+			"conditionInflict": [
+				"paralyzed"
+			]
+		},
+		{
+			"name": "Seldryns' Sightless Seeing",
+			"source": "NoxbrightBestiary",
+			"level": 4,
+			"school": "D",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "touch"
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true,
+				"m": {
+					"text": "a powder made of obsidian worth at least 10 gp, which the spell consumes",
+					"consume": true,
+					"cost": 1000
+				}
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "hour",
+						"amount": 1
+					}
+				}
+			],
+			"entries": [
+				"One creature you touch becomes {@condition blinded} for the duration and gains blindsight to a radius of 15 feet."
+			],
+			"entriesHigherLevel": [
+				{
+					"type": "entries",
+					"name": "At Higher Levels",
+					"entries": [
+						"When you cast this spell using a spell slot of 5th level or higher, increase the radius of the blindsight by 15 feet for every level above 4th."
+					]
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Wizard",
+						"source": "PHB"
+					},
+					{
+						"name": "Warlock",
+						"source": "PHB"
+					},
+					{
+						"name": "Bard",
+						"source": "PHB"
+					},
+					{
+						"name": "Artificer",
+						"source": "TCE"
+					}
+				]
+			}
+		},
+		{
+			"name": "Skartraskin's Secure Sealing",
+			"source": "NoxbrightBestiary",
+			"level": 3,
+			"school": "A",
+			"time": [
+				{
+					"number": 1,
+					"unit": "minute"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "touch"
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true,
+				"m": {
+					"text": "a length of wire made of precious metal worth 10+ gp",
+					"consume": true,
+					"cost": 1000
+				}
+			},
+			"duration": [
+				{
+					"type": "permanent",
+					"ends": [
+						"dispel",
+						"trigger"
+					]
+				}
+			],
+			"meta": {
+				"ritual": true
+			},
+			"entries": [
+				"On the surface of a closable, flammable object no larger than a 1 cubic foot, such as a paper envelope, a bamboo cylinder, or a wooden box, you inscribe a pattern of glowing red lines. When doing so you may select a trigger, which can be a time and/or the object being opened or broken. You may also specify individuals or conditions which do not activate the specified trigger. The object then becomes impervious to water and dirt, and immune to fire and acid damage.",
+				"When the trigger is activated the container glows red destroying itself and dealing {@damage 3d10+10} fire damage to any objects stored inside, which crumble into ash if destroyed. If the container is opened and the trigger is not activated the spell then ends."
+			],
+			"entriesHigherLevel": [
+				{
+					"type": "entries",
+					"name": "At Higher Levels",
+					"entries": [
+						"If cast at 4th level or higher, each creature within 10 feet of the object when triggered must make a Dexterity saving throw or also take the damage, or half as much on a successful save. This damage increases by {@damage 1d10} for each spell level above 4th. "
+					]
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Wizard",
+						"source": "PHB"
+					},
+					{
+						"name": "Artificer",
+						"source": "TCE"
+					}
+				]
+			}
+		},
+		{
+			"name": "Skartraskin's Sudden Summons",
+			"source": "NoxbrightBestiary",
+			"level": 6,
+			"school": "C",
+			"time": [
+				{
+					"number": 1,
+					"unit": "minute"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "touch"
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true,
+				"m": {
+					"text": "a sapphire worth 1,000 gp",
+					"cost": 100000
+				}
+			},
+			"duration": [
+				{
+					"type": "permanent",
+					"ends": [
+						"dispel"
+					]
+				}
+			],
+			"meta": {
+				"ritual": true
+			},
+			"entries": [
+				"You touch an object weighing 10 pounds or less whose longest dimension is 6 feet or less. The spell leaves an {@condition invisible} mark on its surface and invisibly inscribes the name of the item or a code word on the sapphire you use as the material component. Each time you cast this spell, you must use a different sapphire.",
+				"At any time thereafter, a creature can use its action to speak the item's name or the specified code word and crush the sapphire. The item instantly appears where the sapphire was regardless of physical or planar distances, and the spell ends.",
+				"If another creature is holding or carrying the item, it must make an Intelligence saving throw. On a success the item doesn't get transported, but the summoner learns the location and identity of the holder, while the holder knows a summoning was attempted. If it fails, the item disappears from its possession. A creature that can see the mark automatically succeeds on this saving throw.",
+				"{@spell Dispel magic} or a similar effect successfully applied to the sapphire ends this spell's effect."
+			],
+			"entriesHigherLevel": [
+				{
+					"type": "entries",
+					"name": "At Higher Levels",
+					"entries": [
+						"When cast at 8th level or higher, the summoner may choose to have a creature that fails the Intelligence saving throw be pulled along with the object, appearing in an unoccupied space adjacent to it."
+					]
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Wizard",
+						"source": "PHB"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Arcana Domain",
+							"shortName": "Arcana",
+							"source": "SCAG"
+						}
+					},
+					{
+						"class": {
+							"name": "Cleric",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Arcana Domain",
+							"shortName": "Arcana",
+							"source": "SCAG"
+						}
+					}
+				]
+			},
+			"miscTags": [
+				"OBJ"
+			]
+		},
+		{
+			"name": "Skartraskin's Superior Surface",
+			"source": "NoxbrightBestiary",
+			"referenceSources": [
+				"EFR",
+				"LLK",
+				"OotA",
+				"SCC-ARiR"
+			],
+			"level": 1,
+			"school": "C",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "feet",
+					"amount": 30
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true,
+				"m": "a drop of mercury"
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "hour",
+						"amount": 1
+					}
+				}
+			],
+			"meta": {
+				"ritual": true
+			},
+			"entries": [
+				"You create an pearlescent, circular plane of force, 1 inch thick, up to 3 feet in diameter, and either flat or curved (to maximum curvature of a hemisphere) in an unoccupied space of your choice that you can see within range. The disk remains for the duration, and can hold up to 500 pounds.",
+				"While the disk is within range you can use an action move the disk up to 15 feet to any unoccupied space within range, including rotating it, tilting it, and/or changing its size or curvature, otherwise the disk is immobile, though a creature can move it with a successful strength check against your spell save DC. If you move more than the range away from it, you may choose to have the disk follow you so that it remains within range of you or for it to stay in place. It can move across uneven terrain, up or down stairs, slopes and the like, but it can't move (or remain) more than 5 feet off the ground. The disk can be used as cover and is immune to all damage other than force.",
+				"If the disk is ever more than 120 feet from you, its maximum weight is exceeded, or it takes force damage, the spell ends."
+			],
+			"entriesHigherLevel": [
+				{
+					"type": "entries",
+					"name": "At Higher Levels",
+					"entries": [
+						"When you cast this spell with a spell slot of 2nd level or higher, the range increases by 15 feet, as does the distance you can move it as an action, and the maximum height it can achieve increases by 10, for each spell slot above 1st. For each spell slot 5th level or higher its maximum diameter increases by 3 ft and the max weight by 500 lbs."
+					]
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Wizard",
+						"source": "PHB"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Bard",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "College of Lore",
+							"shortName": "Lore",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Fighter",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Eldritch Knight",
+							"shortName": "Eldritch Knight",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Rogue",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Arcane Trickster",
+							"shortName": "Arcane Trickster",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Fighter",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Eldritch Knight",
+							"shortName": "Eldritch Knight",
+							"source": "PHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Rogue",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Arcane Trickster",
+							"shortName": "Arcane Trickster",
+							"source": "PHB"
+						}
+					}
+				]
+			},
+			"races": [
+				{
+					"name": "Human (Mark of Making)",
+					"source": "ERLW",
+					"baseName": "Human",
+					"baseSource": "PHB"
+				},
+				{
+					"name": "Tiefling (Mammon)",
+					"source": "MTF",
+					"baseName": "Tiefling",
+					"baseSource": "PHB"
+				}
+			],
+			"optionalfeatures": [
+				{
+					"name": "Book of Ancient Secrets",
+					"source": "PHB",
+					"featureType": [
+						"EI"
+					]
+				},
+				{
+					"name": "Pact of the Tome",
+					"source": "XPHB",
+					"featureType": [
+						"EI"
+					]
+				}
+			],
+			"feats": [
+				{
+					"name": "Magic Initiate",
+					"source": "PHB"
+				},
+				{
+					"name": "Ritual Caster",
+					"source": "PHB"
+				},
+				{
+					"name": "Magic Initiate",
+					"source": "XPHB"
+				},
+				{
+					"name": "Ritual Caster",
+					"source": "XPHB"
+				},
+				{
+					"name": "Quicksmithing",
+					"source": "PSK"
+				},
+				{
+					"name": "Strixhaven Initiate",
+					"source": "SCC"
+				}
+			],
+			"miscTags": [
+				"SGT"
+			]
+		},
+		{
+			"name": "Slayer's Sprint",
+			"source": "NoxbrightBestiary",
+			"level": 3,
+			"school": "V",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "self"
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true
+			},
+			"duration": [
+				{
+					"type": "instant"
+				}
+			],
+			"entries": [
+				"You magically accelerate yourself along a straight, unblocked path up to 30 feet, during which you take no opportunity attacks and this movement is unaffected by difficult terrain. You may make a melee attack against each creature within 5 feet of the path as you pass it (including starting and ending points)."
+			],
+			"entriesHigherLevel": [
+				{
+					"type": "entries",
+					"name": "At Higher Levels",
+					"entries": [
+						"When you cast this spell using a spell slot of 4th-level or higher, the distance you can travel increases by 5 feet for each spell slot level above 3rd."
+					]
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Paladin",
+						"source": "PHB"
+					},
+					{
+						"name": "Ranger",
+						"source": "PHB"
+					},
+					{
+						"name": "Wizard",
+						"source": "PHB"
+					}
+				]
+			}
+		},
+		{
+			"name": "Spatial Exchange",
+			"source": "NoxbrightBestiary",
+			"level": 3,
+			"school": "C",
+			"time": [
+				{
+					"number": 1,
+					"unit": "bonus"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "feet",
+					"amount": 60
+				}
+			},
+			"components": {
+				"v": true
+			},
+			"duration": [
+				{
+					"type": "instant"
+				}
+			],
+			"entries": [
+				"A creature that you can see within range makes a Constitution saving throw. If the creature fails, you and the creature simultaneously teleport into each others spaces, provided you can fit into each others spaces. If you were {@condition grappled} or {@condition restrained} in your previous position, then the teleported creature is instead. If the creature is not teleported, you may instead choose to teleport to an unoccupied space within 15 feet of your original location."
+			],
+			"entriesHigherLevel": [
+				{
+					"type": "entries",
+					"name": "At Higher Levels",
+					"entries": [
+						"When you cast this spell using a spell slot of 4th level or higher, the range and alternate distance you can teleport increases by 15 feet for each slot level above 3rd."
+					]
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Wizard",
+						"source": "PHB"
+					},
+					{
+						"name": "Warlock",
+						"source": "PHB"
+					},
+					{
+						"name": "Sorcerer",
+						"source": "PHB"
+					}
+				]
+			}
+		},
+		{
+			"name": "Utuukulkan's Rapid Flyer",
+			"source": "NoxbrightBestiary",
+			"level": 1,
+			"school": "E",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "touch"
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true,
+				"m": {
+					"text": "hallucinogenic powder, such as fairy dust, worth at least 2 GP, which the spell consumes, and a body part of the recipient",
+					"consume": true,
+					"cost": 500
+				}
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "hour",
+						"amount": 24
+					}
+				}
+			],
+			"meta": {
+				"ritual": true
+			},
+			"entries": [
+				"You cast a spell on a Tiny paper or parchment object, causing it to fold itself into an animated paper plane, bird, etc (1 HP, 13 AC, Dex 16, immunity to poison and psychic damage). You choose a recipient, for which you possess a body part, or a place you have been to and are familiar. The animated object then flies (speed 60 feet, 100 miles/day) to that target by the most direct course available. The flyer will attempt to get as close to the intended recipient as possible and will wait if there is no clear course. When the spell ends it unfolds itself into its original shape and falls to the ground.",
+				"The spell ends when it reaches the intended recipient or location, when the spell's time elapses, or the flyer is otherwise destroyed. If the flyer is undeliverable, such as if the recipient has died, the spell on it will then end.",
+				"If cast on a scroll containing a spell with a range of touch, you may choose to have the scroll activate when the spell ends, destroying the scroll, and targeting the recipient if they are in range. If the delivered spell requires {@status concentration}, the recipient may choose to provide it (the spell fails otherwise)."
+			],
+			"entriesHigherLevel": [
+				{
+					"type": "entries",
+					"name": "At Higher Levels",
+					"entries": [
+						"If you cast this spell using a spell slot of 2nd level or higher, the duration of the spell increases by 24 hours for each slot level above 1st."
+					]
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Ranger",
+						"source": "PHB"
+					},
+					{
+						"name": "Wizard",
+						"source": "PHB"
+					},
+					{
+						"name": "Artificer",
+						"source": "TCE"
+					},
+					{
+						"name": "Bard",
+						"source": "PHB"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Bard",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "College of Lore",
+							"shortName": "Lore",
+							"source": "XPHB"
+						}
+					}
+				]
+			},
+			"affectsCreatureType": [
+				"beast"
+			],
+			"miscTags": [
+				"SGT"
+			],
+			"areaTags": [
+				"ST"
+			]
+		},
+		{
+			"name": "Wall of Pain",
+			"source": "NoxbrightBestiary",
+			"level": 6,
+			"school": "A",
+			"time": [
+				{
+					"number": 1,
+					"unit": "minute"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "touch"
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true,
+				"m": {
+					"text": "a rod or staff worth at least 100 gp",
+					"consume": true,
+					"cost": 5000
+				}
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "hour",
+						"amount": 1
+					}
+				}
+			],
+			"meta": {
+				"ritual": true
+			},
+			"entries": [
+				"You create an {@condition invisible} wall made of 20, 20 foot tall, 5 foot square columns. The columns must be contiguous with one another.",
+				"When casting the spell, choose all creatures or specify a single creature type to be affected. An affected creature takes {@damage 5d6} Psychic damage each time it enters the space of the wall or starts its turn there. A creature unwillingly moved into the wall's space takes half damage.",
+				"A creature that can see {@condition invisible} objects perceives it as a wall of translucent shards and knows what type of creature is affected by it.",
+				"If cast in the same location once a day for 30 days the spell lasts until dispelled."
+			],
+			"entriesHigherLevel": [
+				{
+					"type": "entries",
+					"name": "At Higher Levels",
+					"entries": [
+						"The number of columns increases by 20 for each level above 6th."
+					]
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Cleric",
+						"source": "PHB"
+					},
+					{
+						"name": "Wizard",
+						"source": "PHB"
+					},
+					{
+						"name": "Druid",
+						"source": "PHB"
+					},
+					{
+						"name": "Sorcerer",
+						"source": "PHB"
+					},
+					{
+						"name": "Warlock",
+						"source": "PHB"
+					}
+				]
+			},
+			"damageInflict": [
+				"necrotic",
+				"radiant"
+			],
+			"affectsCreatureType": [
+				"celestial",
+				"elemental",
+				"fey",
+				"fiend",
+				"undead"
+			],
+			"miscTags": [
+				"PIR",
+				"PRM"
+			]
+		},
+		{
+			"name": "Wall of Warding",
+			"source": "NoxbrightBestiary",
+			"level": 4,
+			"school": "A",
+			"time": [
+				{
+					"number": 1,
+					"unit": "minute"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "touch"
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true,
+				"m": {
+					"text": "a specially prepared powder worth at least 5 gp which the spell consumes, and a carved stick worth 100+ gp",
+					"consume": true,
+					"cost": 5000
+				}
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "hour",
+						"amount": 1
+					}
+				}
+			],
+			"meta": {
+				"ritual": true
+			},
+			"entries": [
+				"You draw a contiguous line on a surface creating a magical barrier. The line is up to 100 feet long, which you must traverse as part of the casting, and creates a 30 ft {@condition invisible} wall above it. The line itself is barely visible, requiring a successful Intelligence (Investigation) check against your spell save DC to perceive the line, a creature that can see {@condition invisible} objects sees the wall as shimmering shards, automatically succeeds on the save, and knows what types of creatures are affected.",
+				"Each time an affected creature moves through the wall it must use half of its total movement to do so (it stops short of the wall if it doesn't have the movement to spend), after which it is {@condition stunned} for 1 round. Affected creatures make attacks across the wall with disadvantage and saves against their spells or magical abilities are made with advantage.",
+				"The types of creatures affected depend on the type of powder used in the casting: ",
+				"Celestials: Stardust or crushed meteorite",
+				"Elementals: Ceramic dust",
+				"Fey: Powdered gems",
+				"Fiends: Crushed brimstone or ashes of a rowan tree",
+				"Undead: Powdered bone",
+				"More than one creature type can be affected by combining powders. The DM may choose different components necessary or creature types affected.",
+				"If cast in the same location once a day for 30 days the spell lasts until dispelled."
+			],
+			"entriesHigherLevel": [
+				{
+					"type": "entries",
+					"name": "At Higher Levels",
+					"entries": [
+						"For an affected creature the duration of the stunning increases by 1 round for each level above 4th, unless it succeeds on a Constitution saving throw."
+					]
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Cleric",
+						"source": "PHB"
+					},
+					{
+						"name": "Wizard",
+						"source": "PHB"
+					},
+					{
+						"name": "Druid",
+						"source": "PHB"
+					},
+					{
+						"name": "Artificer",
+						"source": "TCE"
+					},
+					{
+						"name": "Sorcerer",
+						"source": "PHB"
+					},
+					{
+						"name": "Warlock",
+						"source": "PHB"
+					}
+				]
+			},
+			"damageInflict": [
+				"necrotic",
+				"radiant"
+			],
+			"conditionInflict": [
+				"paralyzed"
+			],
+			"affectsCreatureType": [
+				"celestial",
+				"elemental",
+				"fey",
+				"fiend",
+				"undead"
+			],
+			"miscTags": [
+				"PIR",
+				"PRM"
+			]
+		},
+		{
+			"name": "Widogast's Vault of Amber",
+			"source": "NoxbrightBestiary",
+			"level": 4,
+			"school": "T",
+			"time": [
+				{
+					"number": 1,
+					"unit": "minute"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "touch"
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true,
+				"m": "5 pieces of amber worth 200 gp"
+			},
+			"duration": [
+				{
+					"type": "permanent",
+					"ends": [
+						"dispel"
+					]
+				}
+			],
+			"entries": [
+				"You arrange 5 small amber gems in a loose circle around any non-living materials and trace Transmutative sigils above each of them. All materials within the circle are pulled into the largest of the gems and are stored there, in stasis. The contents do not age, weather, or rot. The gem can hold up to 500lbs of material.",
+				"The caster can use an Action to speak a single, chosen word and release the gem's contents onto the ground. Contents are also released if dispelled."
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Wizard",
+						"source": "PHB"
+					}
+				]
+			}
+		},
+		{
+			"name": "Witch Bolt (mod)",
+			"source": "NoxbrightBestiary",
+			"page": 289,
+			"level": 1,
+			"school": "V",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "feet",
+					"amount": 30
+				}
+			},
+			"components": {
+				"s": true,
+				"m": "a twig from a tree that has been struck by lightning"
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "minute",
+						"amount": 1
+					},
+					"concentration": true
+				}
+			],
+			"entries": [
+				"A beam of crackling energy lances out toward a creature within range, forming a sustained arc of lightning between you and a target. Make a ranged spell attack against that creature. On a hit, the target takes {@damage 1d12} lightning damage, its speed is reduced by 5 feet, and it has disadvantage dexterity saves for the duration. On each of your turns for the duration, you can use your bonus action to have that arc deal {@damage 1d12} lightning damage to the target. The arc is broken and spell ends on a target if that target is ever outside the spell's range or if it has {@quickref Cover||3||total cover} from you."
+			],
+			"entriesHigherLevel": [
+				{
+					"type": "entries",
+					"name": "At Higher Levels",
+					"entries": [
+						"When you cast this spell using a spell slot of 2nd and above, make additional ranged spell attacks for each level beyond 1st, targeting the same or multiple creatures. A targets' speed is reduced by an additional 5 feet and damage is dealt simultaneously for each arc attached to a target."
+					]
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Sorcerer",
+						"source": "PHB"
+					},
+					{
+						"name": "Warlock",
+						"source": "PHB"
+					},
+					{
+						"name": "Wizard",
+						"source": "PHB"
+					}
+				],
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Bard",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "College of Lore",
+							"shortName": "Lore",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Fighter",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Eldritch Knight",
+							"shortName": "Eldritch Knight",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Rogue",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Arcane Trickster",
+							"shortName": "Arcane Trickster",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Wizard",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Evoker",
+							"shortName": "Evoker",
+							"source": "XPHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Fighter",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Eldritch Knight",
+							"shortName": "Eldritch Knight",
+							"source": "PHB"
+						}
+					},
+					{
+						"class": {
+							"name": "Rogue",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Arcane Trickster",
+							"shortName": "Arcane Trickster",
+							"source": "PHB"
+						}
+					}
+				]
+			},
+			"feats": [
+				{
+					"name": "Aberrant Dragonmark",
+					"source": "ERLW"
+				},
+				{
+					"name": "Divinely Favored",
+					"source": "DSotDQ"
+				},
+				{
+					"name": "Magic Initiate",
+					"source": "PHB"
+				},
+				{
+					"name": "Magic Initiate",
+					"source": "XPHB"
+				},
+				{
+					"name": "Strixhaven Initiate",
+					"source": "SCC"
+				}
+			],
+			"damageInflict": [
+				"lightning"
+			],
+			"spellAttack": [
+				"R"
+			],
+			"areaTags": [
+				"ST"
+			]
+		},
+		{
+			"name": "Wrack with Suffering",
+			"source": "NoxbrightBestiary",
+			"level": 4,
+			"school": "N",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "feet",
+					"amount": 30
+				}
+			},
+			"components": {
+				"v": true,
+				"s": true
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "hour",
+						"amount": 1
+					}
+				}
+			],
+			"entries": [
+				"You point towards a creature you can see within range, the creature is cursed for the duration. The creature loses any temporary hit points it may have. For the duration it can't gain temporary hit points and if the cursed creature would gain hit points, it must make a Constitution saving throw. If it fails it gains no hit points. If it fails by 5 or more, then it also takes Necrotic damage equal to the amount of hit points it would have gained."
+			],
+			"entriesHigherLevel": [
+				{
+					"type": "entries",
+					"name": "At Higher Levels",
+					"entries": [
+						"If cast with a spell slot of 5th level or higher, choose an additional target for each spell slot above 4th."
+					]
+				}
+			],
+			"classes": {
+				"fromClassList": [
+					{
+						"name": "Wizard",
+						"source": "PHB"
+					},
+					{
+						"name": "Warlock",
+						"source": "PHB"
+					},
+					{
+						"name": "Cleric",
+						"source": "PHB"
+					},
+					{
+						"name": "Bard",
+						"source": "PHB"
+					}
+				]
+			}
+		},
+		{
+			"name": "Wristpocket (bracelet)",
+			"source": "NoxbrightBestiary",
+			"level": 2,
+			"school": "C",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "self"
+				}
+			},
+			"components": {
+				"s": true,
+				"m": "a bracelet worth at least 5 gp"
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "hour",
+						"amount": 1
+					}
+				}
+			],
+			"meta": {
+				"ritual": true
+			},
+			"entries": [
+				"You flick your wrist, causing one object in your hand to vanish. The object, which only you can be holding and can weigh no more than 5 pounds, is transported to an extradimensional space, where it remains for the duration. The spell ends if you die, a {@spell dispel magic} spell is cast on the bracelet, or it is destroyed.",
+				"Until the spell ends, if you are wearing the bracelet, you can use a bonus action to summon the object to your free hand, and you can use your action to return the object to the extradimensional space. An object still in the pocket plane when the spell ends appears on the floor within 5 feet of the creature holding the bracelet."
+			],
+			"entriesHigherLevel": [
+				{
+					"type": "entries",
+					"name": "At Higher Levels",
+					"entries": [
+						"If you cast this spell at higher levels, the duration doubles for each level above 2nd, to a maximum of 24 hrs."
+					]
+				}
+			],
+			"classes": {
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Wizard",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Chronurgy Magic",
+							"shortName": "Chronurgy",
+							"source": "EGW"
+						}
+					},
+					{
+						"class": {
+							"name": "Wizard",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Graviturgy Magic",
+							"shortName": "Graviturgy",
+							"source": "EGW"
+						}
+					},
+					{
+						"class": {
+							"name": "Wizard",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Chronurgy Magic",
+							"shortName": "Chronurgy",
+							"source": "EGW"
+						}
+					},
+					{
+						"class": {
+							"name": "Wizard",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Graviturgy Magic",
+							"shortName": "Graviturgy",
+							"source": "EGW"
+						}
+					}
+				]
+			},
+			"areaTags": [
+				"ST"
+			]
+		},
+		{
+			"name": "Wristpocket (mod)",
+			"source": "NoxbrightBestiary",
+			"level": 2,
+			"school": "C",
+			"time": [
+				{
+					"number": 1,
+					"unit": "action"
+				}
+			],
+			"range": {
+				"type": "point",
+				"distance": {
+					"type": "self"
+				}
+			},
+			"components": {
+				"s": true
+			},
+			"duration": [
+				{
+					"type": "timed",
+					"duration": {
+						"type": "hour",
+						"amount": 1
+					},
+					"concentration": true
+				}
+			],
+			"meta": {
+				"ritual": true
+			},
+			"entries": [
+				"You flick your wrist, causing one object in your hand to vanish. The object, which only you can be holding and can weigh no more than 5 pounds, is transported to an extradimensional space, where it remains for the duration.",
+				"Until the spell ends, you can use a bonus action to summon the object to your free hand, and you can use an action to return the object to its extradimensional space. An object still in the pocket plane when the spell ends appears in your space, at your feet."
+			],
+			"entriesHigherLevel": [
+				{
+					"type": "entries",
+					"name": "At Higher Levels",
+					"entries": [
+						"If you cast this spell at higher levels, the duration doubles for each level above 2nd."
+					]
+				}
+			],
+			"classes": {
+				"fromSubclass": [
+					{
+						"class": {
+							"name": "Wizard",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Chronurgy Magic",
+							"shortName": "Chronurgy",
+							"source": "EGW"
+						}
+					},
+					{
+						"class": {
+							"name": "Wizard",
+							"source": "PHB"
+						},
+						"subclass": {
+							"name": "Graviturgy Magic",
+							"shortName": "Graviturgy",
+							"source": "EGW"
+						}
+					},
+					{
+						"class": {
+							"name": "Wizard",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Chronurgy Magic",
+							"shortName": "Chronurgy",
+							"source": "EGW"
+						}
+					},
+					{
+						"class": {
+							"name": "Wizard",
+							"source": "XPHB"
+						},
+						"subclass": {
+							"name": "Graviturgy Magic",
+							"shortName": "Graviturgy",
+							"source": "EGW"
+						}
+					}
+				]
+			},
+			"areaTags": [
+				"ST"
+			]
+		}
+	]
+}
